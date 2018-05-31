@@ -3,7 +3,7 @@ There a a couple of things you will need before you can edit a Too Human Gamesav
 **Accessing you Gamesave via a PC.**
 This can be via an Xbox360 Transfer Cable, or moving your save onto a USB drive and plugging it into your computer.
 
-** Too Human 1 Save Editor**
+**Too Human 1 Save Editor**
 Yes .. you will need a copy of the save editor, extracted from the zip, on your computer. Make sure you keep the supporting files (.dll) along with the main executable.
 
 **Xbox360 Save Re-signer**
