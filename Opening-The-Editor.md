@@ -6,7 +6,7 @@ Once open you will be presented with the Editor Window. This is where you can st
 
 If you want to compare Gamesaves, you can open more than one Editor Window at a time. Nice!
 
-![EditorWindow](https://github.com/xJam-es/TooHuman1SE/blob/master/docs/img/Wiki/EditorWindow-Character.png)
+![EditorWindow](https://github.com/xJam-es/TooHuman1SE/blob/master/docs/img/Wiki/EditorWindow-Focus.png)
 
 Each of the tabs will be covered in a page on this Wiki, but take note of the options above the tabs. The top left edit box represents the Character Name. Yes - You can change this if you like.
 
