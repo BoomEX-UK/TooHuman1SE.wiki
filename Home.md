@@ -10,17 +10,17 @@ Alternatively if you find a bug or issue, then head to the Issues tab and report
 * Loading Into Too Human
 
 **Basic Editors**
-* Character
+* Character (unfinished)
 * Stats
 * Skill Tree
-* Alignment Tree
+* Alignment Tree (unfinished)
 * Obelisks
-* Tokens
+* Tokens (unfinished)
 
 **Advanced Editors**
 * Charms
 * Runes
-* Armour
+* Armour (unfinished)
 * Weapons
 
 **Other Features**
