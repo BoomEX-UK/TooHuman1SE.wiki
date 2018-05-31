@@ -3,7 +3,7 @@ Welcome to the Too Human 1 Save Editor Wiki. The following pages will be written
 Alternatively if you find a bug or issue, then head to the Issues tab and report it there.
 
 **Getting Started**
-* Start Here
+* [Start Here](https://github.com/xJam-es/TooHuman1SE/wiki/Start-Here)
 * Importing Your First Gamesave
 * Opening The Editor
 * Saving Your Changes
