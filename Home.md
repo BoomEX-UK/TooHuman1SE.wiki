@@ -25,3 +25,4 @@ Alternatively if you find a bug or issue, then head to the Issues tab and report
 
 **Other Features**
 * Sectors
+* Log Window
