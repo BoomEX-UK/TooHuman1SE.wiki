@@ -27,4 +27,8 @@ Alternatively if you find a bug or issue, then head to the Issues tab and report
 * Sectors
 * Log Window
 
+
+***
+
+
 ![Logo](https://github.com/xJam-es/TooHuman1SE/blob/master/docs/img/logo-2x.png)
