@@ -2,14 +2,14 @@ Welcome to the Too Human 1 Save Editor Wiki. The following pages will be written
 
 Alternatively if you find a bug or issue, then head to the Issues tab and report it there.
 
-Getting Started:
+**Getting Started**
 * Start Here
 * Importing Your First Gamesave
 * Opening The Editor
 * Saving Your Changes
 * Loading Into Too Human
 
-Basic Editors:
+**Basic Editors**
 * Character
 * Stats
 * Skill Tree
@@ -17,12 +17,11 @@ Basic Editors:
 * Obelisks
 * Tokens
 
-
-Advanced Editors:
+**Advanced Editors**
 * Charms
 * Runes
 * Armour
 * Weapons
 
-Other Features:
+**Other Features**
 * Sectors
