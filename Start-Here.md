@@ -14,6 +14,4 @@ Once you have completed your editing, you will need to import the new save data 
 * [Velocity 360](https://github.com/hetelek/Velocity/downloads)
 * [Horizon](https://www.wemod.com/horizon)
 
-
-
 Once you have these ready, you can import your first save.
