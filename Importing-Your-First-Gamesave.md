@@ -10,6 +10,6 @@ Use the Main Menu to select **Import Gamesave..** (if you have more than one, yo
 
 Once imported, all valid saves will appear in the Main Window. The icon to the left represents the character class, with a basic summary below the name to help you identify multiple saves. 
 
-![NewSave](https://github.com/xJam-es/TooHuman1SE/blob/master/docs/img/Wiki/MainWindow-NewSave.png
+![NewSave](https://github.com/xJam-es/TooHuman1SE/blob/master/docs/img/Wiki/MainWindow-NewSave.png)
 
 Now, you're ready to edit!
