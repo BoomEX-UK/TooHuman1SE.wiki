@@ -6,10 +6,10 @@ Once open you will be presented with the Editor Window. This is where you can st
 
 If you want to compare Gamesaves, you can open more than one Editor Window at a time. Nice!
 
-Each of the tabs will be covered in a page on this Wiki, but take note of the options above the tabs. The top left edit box represents the Character Name. Yes - You can change this if you like.
+Each of the tabs will be covered in a page on this Wiki, but take note of the options above the tabs.
 
 ![EditorWindow](https://github.com/xJam-es/TooHuman1SE/blob/master/docs/img/Wiki/EditorWindow-Focus.png)
 
-The number at the top right represents where the save sits on the in-game "Character Select" screen. The top save is slot 0, the bottom save is slot 5.
+The top left edit box represents the Character Name. Yes - You can change this if you like. The number at the top right represents where the save sits on the in-game "Character Select" screen. The top save is slot 0, the bottom save is slot 5.
 
 **Note** You cannot have 2 saves with the same Slot, or with the same Name. It confuses the game!
