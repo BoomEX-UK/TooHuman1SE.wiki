@@ -1,4 +1,6 @@
-Welcome to the Too Human 1 Save Editor Wiki
+Welcome to the Too Human 1 Save Editor Wiki. The following pages will be written over time, so please be patient. If you have a question that is not addressed in these pages then why not get in touch directly.
+
+Alternatively if you find a bug or issue, then head to the Issues tab and report it there.
 
 Getting Started:
 * Start Here
