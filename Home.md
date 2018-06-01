@@ -7,7 +7,7 @@ Alternatively if you find a bug or issue, then head to the [Issues](https://gith
 * [Importing Your First Gamesave](https://github.com/xJam-es/TooHuman1SE/wiki/Importing-Your-First-Gamesave)
 * [Opening The Editor](https://github.com/xJam-es/TooHuman1SE/wiki/Opening-The-Editor)
 * [Saving Your Changes](https://github.com/xJam-es/TooHuman1SE/wiki/Saving-Your-Changes)
-* Loading Into Too Human
+* [Loading Into Too Human](https://github.com/xJam-es/TooHuman1SE/wiki/Loading-Into-Too-Human)
 
 **Basic Editors**
 * Character (unfinished)
