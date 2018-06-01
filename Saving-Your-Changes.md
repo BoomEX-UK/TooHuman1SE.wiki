@@ -1,8 +1,10 @@
 Once you have used the Editor and made your changes, you can save your changes by using the **Export Save..** button at the top of the Editor window.
 
+If you have changed the Slot or Name then make sure you have no other saves on your Xbox360 storage with the same Slot or Name (it confuses the game).
+
 ![EditorWindow](https://github.com/xJam-es/TooHuman1SE/blob/master/docs/img/Wiki/EditorWindow-Focus.png)
 
-If you have changes the Slot or Name, make sure you have no other saves on your Xbox360 storage with the same Slot or Name (it confuses the game).
+
 
 The suggested name for the save is savegame.txt. This is the name the Gamesave uses internally, you do not have to use the same name but it is recommended.
 
